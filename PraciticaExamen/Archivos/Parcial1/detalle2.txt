@@ -1,0 +1,6 @@
+0001
+5
+Venta online
+0002
+0
+Control de stock

@@ -1,0 +1,10 @@
+10
+FarmaA
+01/01/2026
+3
+Contado
+15
+FarmaC
+03/01/2026
+10
+Contado

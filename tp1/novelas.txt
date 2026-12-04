@@ -1,0 +1,8 @@
+101 1500.50 Drama
+El túnel
+102 2300.00 Policial
+Los siete locos
+103 1850.25 CienciaFiccion
+La invencion de Morel
+104 3100.00 Fantastico
+Bestiario

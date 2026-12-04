@@ -1,0 +1,18 @@
+1
+Remera Algodon
+Azul
+Verano
+10
+1500.50
+2
+Pantalon Jean
+Negro
+Invierno
+5
+3000.00
+3
+Campera Cuero
+Marron
+Invierno
+2
+8000.00

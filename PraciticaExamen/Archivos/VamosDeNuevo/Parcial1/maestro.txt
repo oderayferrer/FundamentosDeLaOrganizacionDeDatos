@@ -1,0 +1,21 @@
+1
+Zapatillas Deportivas
+Modelo running
+123456
+Calzado
+50
+10
+2
+Remera Algodon
+Remera manga corta azul
+654321
+Ropa
+20
+5
+3
+Pantalon Jean
+Pantalon clasico negro
+111222
+Ropa
+15
+20

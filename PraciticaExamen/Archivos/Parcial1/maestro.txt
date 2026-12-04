@@ -1,0 +1,18 @@
+0001
+Yerba Mate
+Yerba suave 1kg
+1234567890123
+Almacen
+10 20
+0002
+Galletitas de Chocolate
+Galletitas dulces paquete chico
+1234567890124
+Golosinas
+50 10
+0003
+Leche Entera
+Leche en sachet 1L
+1234567890125
+Lacteos
+15 10

@@ -1,0 +1,6 @@
+0001
+10
+Venta en mostrador
+0003
+2
+Venta por pagina web

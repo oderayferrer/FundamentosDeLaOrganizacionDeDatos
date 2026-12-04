@@ -1,0 +1,10 @@
+12
+FarmaE
+01/01/2026
+4
+Tarjeta
+20
+FarmaB
+02/01/2026
+1
+Contado

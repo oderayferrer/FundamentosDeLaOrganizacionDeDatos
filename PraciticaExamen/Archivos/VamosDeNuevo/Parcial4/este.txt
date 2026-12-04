@@ -1,0 +1,15 @@
+Codigo de sucursal: 1
+Identificacion de Autor: 10
+ ISBN: 100 Total de ejemplares vendidos del libro: 2
+ ISBN: 101 Total de ejemplares vendidos del libro: 1
+Total de ejemplares vendidos del autor 3
+Identificacion de Autor: 20
+ ISBN: 200 Total de ejemplares vendidos del libro: 1
+Total de ejemplares vendidos del autor 1
+Total de ejemplares vendidos en la sucursal: 4
+Codigo de sucursal: 2
+Identificacion de Autor: 30
+ ISBN: 300 Total de ejemplares vendidos del libro: 1
+Total de ejemplares vendidos del autor 1
+Total de ejemplares vendidos en la sucursal: 1
+Total de ejemplares vendidos en la cadena: 5
