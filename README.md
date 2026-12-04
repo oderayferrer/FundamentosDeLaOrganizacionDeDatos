@@ -1,52 +1,45 @@
-# Fundamentos de la Organización de Datos
+# 📚 Fundamentos de la Organización de Datos - UNLP
 
-Este repositorio contiene la resolución de las prácticas, ejercicios y trabajos correspondientes a la materia **Fundamentos de la Organización de Datos**. El curso estudia cómo se almacenan, organizan y recuperan los datos en memoria secundaria, y qué estructuras permiten hacerlo de forma eficiente.
-
----
+¡Hola! En este repositorio voy subiendo las resoluciones de las prácticas y ejercicios de la materia Fundamentos de la Organización de Datos, cursada en la Facultad de Informática de la UNLP.
 
 ## ⚠️ Disclaimer
 > [!IMPORTANT]
-> Las resoluciones compartidas en este repositorio son de carácter personal. No representan las soluciones oficiales de las cátedras.
+> Las resoluciones compartidas en este repositorio son de carácter personal. No representan necesariamente las soluciones oficiales de las cátedras. Úsalos como guía de estudio.
 
 > [!NOTE]
 > Los ejercicios que no figuran en este repositorio fueron resueltos en papel, por lo que no están subidos en formato digital.
 
----
-
-## 📚 Estructura del Repositorio
-
-El contenido se organiza según los temas principales de la materia:
-
-### 1. Archivos Secuenciales
-Fundamentos del manejo de archivos en memoria secundaria.
+## 🚀 Tecnologías Utilizadas
 
 * **Lenguaje:** Pascal
-* **Conceptos clave:** Archivos de texto y binarios, altas, bajas y modificaciones, recorrido y búsqueda, corte de control, merge y actualización de archivos maestros con detalles.
+* **IDE:** Lazarus / Free Pascal
+* **Control de Versiones:** Git & GitHub
 
-### 2. Archivos con Organización Eficiente
-Técnicas para mejorar el acceso a los datos.
+## 📁 Enunciados de las Prácticas
 
-* **Conceptos clave:** Acceso directo, registros de longitud fija y variable, bajas lógicas y físicas, reutilización de espacio libre, ordenamiento externo.
+🔹 [Práctica 1: Archivos](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/blob/main/Practicas/FOD%20-%20Practica%201%20-%20Archivos.pdf)
+🔹 [Práctica 2: Archivos - Algorítmica clásica](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/blob/main/Practicas/Pr%C3%A1ctica%202%20-%20Archivos%20-%20Algor%C3%ADtmica%20cl%C3%A1sica%20%281%29.pdf)
+🔹 [Práctica 3: Archivos - Bajas](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/blob/main/Practicas/FOD%20-%20Practica%203%20-%20Archivos%20-%20Bajas.pdf)
+🔹 [Práctica 4: Árboles B](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/blob/main/Practicas/Pr%C3%A1ctica%204%20-%20Arboles%20B.pdf)
+🔹 [Práctica 5: Hashing](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/blob/main/Practicas/Practica5-Hashing.pdf)
 
-### 3. Índices y Árboles
-Estructuras que aceleran las búsquedas sobre archivos de gran tamaño.
+## 💻 Resoluciones en Pascal
 
-* **Conceptos clave:** Índices, árboles binarios, árboles AVL, árboles B, B+ y B*.
+🔹 [Trabajo Práctico 1](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/tree/main/trabajoPractico1)
+🔹 [Trabajo Práctico 2](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/tree/main/trabajoPractico2)
 
-### 4. Hashing
-* **Conceptos clave:** Dispersión estática y extensible, funciones de hash, manejo de colisiones y desborde.
+## 📝 Práctica para Parciales y Finales
 
----
+🔹 [Parciales resueltos](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/tree/main/PraciticaExamen/Archivos/PracticaRecu)
+🔹 [Ejemplos de examen](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/tree/main/ejemplosDeExamen)
+🔹 [Finales y teóricos](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/tree/main/finalesyteoricos)
 
-## 🛠️ Tecnologías y Herramientas
+## 📖 Material Teórico
 
-* **Pascal:** Compilador Free Pascal / Lazarus u otro IDE de tu preferencia.
+En la carpeta [Teorias](https://github.com/oderayferrer/FundamentosDeLaOrganizacionDeDatos/tree/main/Teorias) dejo las clases: archivos, archivos de texto, maestro-detalle, corte de control, merge, bajas, árboles B y B+, y hashing.
 
----
+## 📬 Contacto
 
-## 🚀 Cómo ejecutar los proyectos
+¿Tenés alguna duda, querés conectar o tenés alguna corrección?
 
-Cada carpeta puede tener sus propias instrucciones, pero a nivel general:
-
-* **Para Pascal:** Los archivos `.pas` pueden compilarse con Free Pascal Compiler (`fpc nombre_archivo.pas`) o ejecutarse directamente desde el IDE.
-* **Archivos de datos:** Algunos ejercicios generan o leen archivos binarios y de texto; conviene ejecutar el programa desde la misma carpeta donde están esos archivos.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oderay-ferrer)
