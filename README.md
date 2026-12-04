@@ -41,7 +41,6 @@ Estructuras que aceleran las búsquedas sobre archivos de gran tamaño.
 ## 🛠️ Tecnologías y Herramientas
 
 * **Pascal:** Compilador Free Pascal / Lazarus u otro IDE de tu preferencia.
-* **Git y GitHub:** Control de versiones.
 
 ---
 
